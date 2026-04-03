@@ -10,7 +10,7 @@ A curated list of papers, tools, and resources exploring how interpretability en
 
 ### 1. Mechanistic Interpretability 
 *Focuses on reverse-engineering models to guarantee safe and expected behaviors.*
-* **Surveys & Overviews**: (这里可以预留位置放最新的机制可解释性综述文献)
+* **Surveys & Overviews**: 
 * **Circuit Analysis**: Understanding specific sub-networks.
 * **Feature Extraction**: Identifying human-interpretable features.
 
