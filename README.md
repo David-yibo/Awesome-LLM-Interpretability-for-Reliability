@@ -11,7 +11,7 @@ A curated list of papers, tools, and resources exploring how interpretability en
 ### 1. Mechanistic Interpretability 
 *Focuses on reverse-engineering models to guarantee safe and expected behaviors.*
 * **Surveys & Overviews**:
-  Explainability for Large Language Models: A Survey https://arxiv.org/abs/2309.01029
+* Explainability for Large Language Models: A Survey https://arxiv.org/abs/2309.01029
 * **Circuit Analysis**: Understanding specific sub-networks.
 * **Feature Extraction**: Identifying human-interpretable features.
 
