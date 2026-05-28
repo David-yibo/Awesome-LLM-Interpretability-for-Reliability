@@ -3,10 +3,11 @@ A curated list of papers, tools, and resources exploring how interpretability en
 
 ## 📑 Table of Contents
 - [1. Mechanistic Interpretability (机制可解释性)](#1-mechanistic-interpretability)
-- [2. Epistemic Uncertainty & Probing (认知不确定性与探针)](#2-epistemic-uncertainty--probing)
+- [2. Uncertainty & Hallucination (不确定性与幻觉)](#2-epistemic-uncertainty--probing)
 - [3. Knowledge Activation & Reasoning (知识激活与推理)](#3-knowledge-activation--reasoning)
 - [4. Robustness & Embedding Models (鲁棒性与表征)](#4-robustness--embedding-models)
-- [5. Tools & Codebases (开源工具)](#5-tools--codebases)
+- [5. Cognitive heuristic(认知启发)](#1-mechanistic-interpretability)
+- [6. Tools & Codebases (开源工具)](#5-tools--codebases)
 
 ### 1. Mechanistic Interpretability 
 *Focuses on reverse-engineering models to guarantee safe and expected behaviors.*
